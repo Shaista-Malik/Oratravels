@@ -1,0 +1,179 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    padding: 3rem 0;
+}
+.card{
+    width: 25%;
+}
+
+
+.BgcImg{
+    background-color: grey;
+    width: 100%;
+    height: 100%;
+    position: relative;
+    aspect-ratio: 1/.75;
+    overflow: hidden;
+}
+.heroInner{
+    display: flex;
+}
+.BgcImg:hover .ImgClr{
+        background: #2e25d9;
+background: linear-gradient(90deg, rgba(46, 37, 217, 1) 0%, rgba(9, 9, 121, 0.48) 41%, rgba(0, 212, 255, 1) 100%);
+transform: translateY(-100%);
+}
+
+.ImgClr{
+
+position: absolute;
+width: 100%;
+height: 100%;
+top: 0;
+left: 0;
+z-index: 2;
+transition: all 0.9s linear;
+
+
+}
+
+.CrdImg{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+         /* ....main */
+
+ .main {
+    display: flex;
+    justify-content: center;  /* centers the .Container horizontally */
+    align-items: center;       /* optional: centers vertically if you want */
+    width: 100%;
+}
+.Container{
+    width: 90%;
+    padding: 0 3rem;
+    display: flex;
+    /* height: 70%; */
+justify-content: space-between; /* adds equal spacing between left and right */
+    margin: 0 auto;
+
+}
+
+.left{
+    width: 35%;
+  position: relative;
+  background-color: rgba(32, 85, 96, 0.5);
+  overflow: hidden;
+}
+
+.right{
+    display: flex;
+    flex-wrap: wrap;
+    width: 75%;
+
+   
+}
+
+.text{
+    padding: 3rem 3rem;
+    color: white;
+}
+
+
+
+
+
+.Cards{
+    width: 50%;
+    /* background-color: grey; */
+
+}   
+
+.Adventure{
+position: absolute;
+
+z-index: -2;
+
+ height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+                               /* .........Activitysection....... */
+
+.actcontainer{
+width: 100%;
+padding: 3rem 0;
+} 
+
+.activityinner{
+
+    position: relative;
+    overflow: hidden;
+    background-color: rgba(35, 35, 133, 0.5);
+    /* display: flex; */
+
+}
+.bgcAct{
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    width: 100%;
+    height: 100%;
+
+}
+
+.AdvTxt{
+color: white;
+text-align: center;
+}
+
+.card-wrappers {
+  display: flex;
+  flex-wrap: wrap;              /* allows wrapping to next row */
+  justify-content: space-between; /* spreads cards evenly */
+  gap: 2rem;                    /* adds spacing between cards */
+  padding: 2rem 3rem;           /* optional: spacing around the whole grid */
+}
+
+.advCards{
+    width: 30%;
+    background-color: rgb(254, 249, 249);
+    aspect-ratio: 1/.25;
+    position: relative;
+    overflow: hidden;
+}
+
+.OverlayCrds{
+    background-color: #dadae2;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 2;
+      transform: translateX(-100%);
+      /* padding: 3rem 3rem; */
+}
+.desc{
+    display: flex;
+    align-items: center;
+    padding:  1rem 2rem;
+}
+
+.card-description{
+    padding: 1rem 2rem;
+}
+.advCards:hover .OverlayCrds {
+    background: linear-gradient(90deg, rgba(46, 37, 217, 0.73) 0%, rgba(9, 9, 121, 0.48) 41%, rgba(4, 0, 255, 0.675) 100%);
+    transform: translateX(0);
+    transition: all 0.9s linear;
+}
+
+   
